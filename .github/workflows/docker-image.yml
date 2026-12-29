@@ -31,7 +31,7 @@ jobs:
         docker build -t resetmancol/docker-graphql:0.0.2 .
     - name: Push Docker Image
       run:
-        docker push resetmancol/docker-graphql:0.0.2 .
+        docker push resetmancol/docker-graphql:0.0.2
         echo "push realizado con extio"
 
 
