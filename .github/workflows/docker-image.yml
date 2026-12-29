@@ -25,6 +25,16 @@ jobs:
         echo "Iniciando login"
         docker login -u $DOCKER_USER -P $DOCKER_PASSWORD
         echo "fin del login"
+    
+    - name: Build Docker Image
+      run:
+        docker build -t resetmancol/docker-graphql:0.0.2 .
+    - name: Push Docker Image
+      run:
+        docker push resetmancol/docker-graphql:0.0.1 .
+        echo "push realizado con extio"
+
+
         
 #    - name: Build the Docker image
 #      run: docker build . --file Dockerfile --tag my-image-name:$(date +%s)
