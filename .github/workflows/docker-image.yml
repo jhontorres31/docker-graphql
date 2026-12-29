@@ -26,9 +26,13 @@ jobs:
         docker login -u $DOCKER_USER -p $DOCKER_PASSWORD
         echo "fin del login"
     
-    - name: Docker Logout
-      run: 
-        docker logout || true echo "$DOCKER_PASSWORD" | docker login -u "$DOCKER_USER" --password-stdin
+    - name: Build Docker Image
+      run: docker build -t resetmancol/docker-graphql:0.0.2 .
+
+    - name: Push Docker Image
+      run: |
+        docker push resetmancol/docker-graphql:0.0.2
+        
     
         
 
