@@ -32,7 +32,7 @@ jobs:
     - name: Push Docker Image
       run:
         docker push resetmancol/docker-graphql:0.0.2
-        echo "push realizado con extio"
+        echo "push realizado con exito"
 
 
         
